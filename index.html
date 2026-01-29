@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <title>前から来るブロックをよけるゲーム</title>
+    <link rel="stylesheet" href="css/ゲーム.css">
+</head>
+
+<body>
+    <audio id="bgm" src="bgm.mp3" loop></audio>
+    <div class="game-wrapper">
+        <div class="header">
+            <h1>前から来るブロックをよけるゲーム</h1>
+            <p>スコア: <span id="score">0</span></p>
+        </div>
+
+        <div class="canvas-container">
+            <canvas id="gameCanvas" width="400" height="600"></canvas>
+
+            <button id="startButton" class="start-btn">スタート</button>
+
+            <div id="gameOverScreen" class="overlay">
+                <h2>GAME OVER</h2>
+                <p id="finalScore">Score: 0</p>
+                <button onclick="startGame()">リトライ</button>
+            </div>
+        </div>
+
+        <p class="instructions">← → キーで移動して、赤いブロックを避けろ！1000ポイント以上取れれば達人！！</p>
+    </div>
+    <script src="js/ゲーム.js"></script>
+</body>
+
+</html>
